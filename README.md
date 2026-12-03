@@ -83,6 +83,7 @@ The substituted equation shows "(9.81 × 2)". It should read 9.81 × 0.2; the re
 
 - **PTFE printability:** the report calls PTFE 3D-printable. PTFE does not flow when melted and cannot be printed by FDM. A PTFE lid would need machining or a specialized process; an alternative is a printable hydrophobic polymer or a PTFE coating.
 - **"PP is the only plastic allowed for food (WHO)"** is overstated and based on a weak source. Several plastics (e.g. PET, HDPE) are approved for food contact.
+- **Wettability:** capillary transport toward the vertex requires the liquid to wet the walls (Concus–Finn condition, θ + α < 90°). Untreated PP is hydrophobic (water contact angle ≈ 90–105°), so the inside of the cup would need a hydrophilic treatment or coating, e.g. plasma treatment.
 - **"100 % phase separation"** is an idealization. Passive separation is very effective in converging geometries, but the report does not quantify it.
 - **Flow simulation:** standard single-phase flow simulation does not model surface tension, so the animation shows flow paths but cannot demonstrate capillary behavior. Validation would need a multiphase model with surface tension (e.g. VOF) or a drop-tower test.
 - **Materials:** the parts list assigns PP to the filter container lip, while the text suggests PTFE for it.

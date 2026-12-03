@@ -1,0 +1,7 @@
+# Original 50 MB animation (still available on GrabCAD); the repo uses the compressed versions
+media/Animation.gif
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
